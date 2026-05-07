@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Public+Sans:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "background": "#f3faff",
+                    "surface-variant": "#cfe6f2",
+                    "secondary-fixed-dim": "#71d7cd",
+                    "surface-container-low": "#e6f6ff",
+                    "secondary": "#006a63",
+                    "on-tertiary-fixed": "#141d21",
+                    "on-tertiary-container": "#c6cfd5",
+                    "surface-container-highest": "#cfe6f2",
+                    "on-surface": "#071e27",
+                    "on-secondary-container": "#006f67",
+                    "on-primary-fixed": "#001945",
+                    "inverse-surface": "#1e333c",
+                    "on-tertiary": "#ffffff",
+                    "inverse-primary": "#b0c6ff",
+                    "error-container": "#ffdad6",
+                    "tertiary-container": "#50595e",
+                    "on-primary-container": "#bcceff",
+                    "on-error-container": "#93000a",
+                    "on-primary-fixed-variant": "#00419c",
+                    "on-background": "#071e27",
+                    "surface": "#f3faff",
+                    "on-tertiary-fixed-variant": "#3f484d",
+                    "surface-tint": "#1d59c1",
+                    "on-error": "#ffffff",
+                    "outline": "#737784",
+                    "on-surface-variant": "#434653",
+                    "inverse-on-surface": "#dff4ff",
+                    "on-secondary": "#ffffff",
+                    "secondary-container": "#8bf1e6",
+                    "on-primary": "#ffffff",
+                    "primary-fixed": "#d9e2ff",
+                    "primary-container": "#0f52ba",
+                    "secondary-fixed": "#8ef4e9",
+                    "tertiary": "#394246",
+                    "outline-variant": "#c3c6d5",
+                    "surface-container": "#dbf1fe",
+                    "surface-dim": "#c7dde9",
+                    "tertiary-fixed": "#dbe4ea",
+                    "on-secondary-fixed-variant": "#00504a",
+                    "error": "#ba1a1a",
+                    "on-secondary-fixed": "#00201d",
+                    "primary-fixed-dim": "#b0c6ff",
+                    "primary": "#003c90",
+                    "tertiary-fixed-dim": "#bfc8ce",
+                    "surface-bright": "#f3faff",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-high": "#d5ecf8"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-sm": "12px",
+                    "section-padding": "80px",
+                    "gutter": "24px",
+                    "unit": "8px",
+                    "stack-md": "24px",
+                    "container-max": "1200px",
+                    "stack-lg": "48px"
+            },
+            "fontFamily": {
+                    "h1": ["Manrope"],
+                    "label-caps": ["Manrope"],
+                    "button": ["Manrope"],
+                    "h2": ["Manrope"],
+                    "h3": ["Manrope"],
+                    "body-md": ["Public Sans"],
+                    "body-lg": ["Public Sans"]
+            },
+            "fontSize": {
+                    "h1": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-caps": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                    "button": ["16px", {"lineHeight": "1", "fontWeight": "600"}],
+                    "h2": ["36px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "h3": ["24px", {"lineHeight": "1.4", "letterSpacing": "0", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .clinical-shadow {
+            box-shadow: 0 4px 20px -2px rgba(15, 82, 186, 0.05);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md border-b border-slate-100 dark:border-slate-800">
+<div class="flex justify-between items-center h-20 px-8 max-w-[1200px] mx-auto">
+<a class="text-2xl font-extrabold text-blue-700 dark:text-blue-400 tracking-tighter font-h1 hover:opacity-80 transition-opacity" href="#beranda">MedikaHealth</a>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-blue-700 dark:text-blue-400 border-b-2 border-blue-700 dark:border-blue-400 pb-1 font-manrope text-sm font-semibold tracking-tight transition-all duration-300" href="#beranda">Beranda</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-300 transition-colors font-manrope text-sm font-semibold tracking-tight" href="#layanan">Layanan</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-300 transition-colors font-manrope text-sm font-semibold tracking-tight" href="#tentang-kami">Tentang Kami</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-300 transition-colors font-manrope text-sm font-semibold tracking-tight" href="#kontak">Kontak</a>
+</div>
+<div class="flex items-center gap-4">
+<a class="hidden lg:block text-blue-700 font-button text-button px-4 py-2 hover:bg-slate-50 transition-all active:scale-95 rounded-lg" href="#kontak">Konsultasi Gratis</a>
+<a class="bg-primary text-on-primary font-button text-button px-6 py-3 rounded-lg hover:bg-primary-container transition-all active:scale-95 shadow-sm inline-block" href="#kontak">Daftar Sekarang</a>
+</div>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative overflow-hidden py-section-padding bg-gradient-to-br from-white to-surface-container-low" id="beranda">
+<div class="max-w-[1200px] mx-auto px-8 grid lg:grid-cols-2 gap-12 items-center">
+<div class="z-10">
+<span class="inline-block px-4 py-1.5 mb-6 rounded-full bg-secondary-container text-on-secondary-container font-label-caps text-label-caps">INOVASI KESEHATAN DIGITAL</span>
+<h1 class="font-h1 text-h1 text-primary mb-6">Solusi Kesehatan Masa Depan</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-lg">
+                    Akses layanan medis profesional langsung dari genggaman Anda. Menghubungkan Anda dengan dokter terbaik melalui teknologi modern yang aman dan terpercaya.
+                </p>
+<div class="flex flex-wrap gap-4">
+<a class="bg-primary text-on-primary font-button text-button px-8 py-4 rounded-lg hover:scale-105 transition-all duration-300 active:scale-95 flex items-center gap-2 shadow-md hover:bg-primary-container" href="#kontak">
+                        Mulai Sekarang
+                        <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</a>
+<a class="border border-outline-variant text-primary font-button text-button px-8 py-4 rounded-lg hover:bg-white hover:border-primary transition-all active:scale-95" href="#layanan">
+                        Lihat Layanan
+                    </a>
+</div>
+<div class="mt-12 flex items-center gap-6">
+<div class="flex -space-x-3">
+<div class="w-10 h-10 rounded-full border-2 border-white overflow-hidden bg-slate-200">
+<img class="w-full h-full object-cover" data-alt="professional male doctor in white coat smiling with blurred clinical background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAcHPENsj9zY2yUi4jeWwJph8VP1-7iKeVnnhiND4SLlOZVx03NZuoWdDkd8l-LIK8r6T-BLUEYvj4PheYowpUEGNlf-rKhCySYfubUxQ-vzrlgjv2RHsfgkN_Dfd5INQazvL2aPv5UuNz7p_bqVVHovzZANAJzt5_GL4mHetZp83Rbm7v01PyX7Okiv8pyaCloyzzjU3_lenidSfFw52DGn0Mz39gXMh1Bsh2AyUwZC-RfIccE1-tA6Ok6AKstARDvelE92bhaln29"/>
+</div>
+<div class="w-10 h-10 rounded-full border-2 border-white overflow-hidden bg-slate-200">
+<img class="w-full h-full object-cover" data-alt="friendly female doctor wearing glasses and stethoscope looking confident" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQwQOeBX_6nKi0zk6wAqA2o7DdASo02B-kMqWfz7KXDPUefLhegcZn6K9AW5IyBKIXbA78Qpy9V7El5CzMCkklEilKUFEl4HY-pi6GAnta02ZyYhC1gS9LAvFFYhKN6NOiz0jtuw0UydUCa7HulkcI22LU_5binqAWcbsdujeGfiblYpp6UZkIDEMHTuayLNB9TW40WL-kAHzgFmQwiaf7g_MA_0sbLIaZUAq2cP8GmgtyUjE9SCIgueqvD28EfhSrmlRCsK0mWJbC"/>
+</div>
+<div class="w-10 h-10 rounded-full border-2 border-white overflow-hidden bg-slate-200">
+<img class="w-full h-full object-cover" data-alt="smiling medical professional in scrubs looking directly at camera" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUjZIx3wN34c6nbs1nI7LoANDdT0elpsVRoPa6pwccvzmNZ1n7euqB7MdKg1Wh1eal-NpMBGArlU9lnoW_1hbavWygBDgMjZE2SRo-CdFJBhszclocd6TPtR8B08kub85KoDOJaxfopMR6jWQEmqrGDP-R9-l5DOAWDSwlzMU3NOiZQMilVk2wTk4GOQnaPWXDfu5dSx1aNUjwJ4hCWmR9m5DfNF9zgNCHkKq33lT1dWQc3rrior7MOna0R0N_i3Ef8yjNjH5PWrLZ"/>
+</div>
+</div>
+<p class="text-sm font-medium text-on-surface-variant"><span class="text-primary font-bold">10,000+</span> Pasien Terlayani</p>
+</div>
+</div>
+<div class="relative">
+<div class="absolute -top-12 -left-12 w-64 h-64 bg-secondary-container rounded-full opacity-20 blur-3xl"></div>
+<div class="absolute -bottom-12 -right-12 w-80 h-80 bg-primary-fixed rounded-full opacity-30 blur-3xl"></div>
+<div class="relative z-10 rounded-2xl overflow-hidden clinical-shadow border border-white">
+<img class="w-full h-full object-cover shadow-2xl" data-alt="modern medical consultation using a digital tablet in a clean well-lit office with soft focus" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCw3BV_tLVdGpQywcAD_hnka4wBTUjMlukCRkc65PZh1YilSOj0Sw9rzxMPpR4TzdZzWjFIv5utkKpcQ6GUhsWeRp5ebkVmVm9qGAamnxvOOmScMPDeZObWEKxPAE_tGmM1JH1jCoB9V2WCOPKlvLlYm5sC9j_cM8hCtCaBabdIHPWsX8Zejv6i9Uh5zMlaq6T3AdkyuL2CuSJVDYufVg6E_feCe6Spf3SBWxIZLCXC1bGRu5X-PtWPzwekIJcKVpBfazWJ0tqOVNZ"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Penawaran Utama -->
+<section class="py-section-padding bg-white" id="layanan">
+<div class="max-w-[1200px] mx-auto px-8">
+<div class="text-center mb-16">
+<h2 class="font-h2 text-h2 text-primary mb-4">Layanan Unggulan Kami</h2>
+<p class="font-body-md text-on-surface-variant max-w-2xl mx-auto">Dirancang untuk memberikan kenyamanan maksimal dalam mengelola kesehatan Anda secara digital.</p>
+</div>
+<div class="grid md:grid-cols-3 gap-gutter">
+<!-- Card 1 -->
+<div class="group bg-surface-container-low p-8 rounded-xl border border-transparent hover:border-primary-container transition-all duration-300 hover:translate-y-[-8px]">
+<div class="w-14 h-14 bg-white rounded-lg flex items-center justify-center text-primary mb-6 shadow-sm">
+<span class="material-symbols-outlined text-3xl" data-icon="video_call">video_call</span>
+</div>
+<h3 class="font-h3 text-h3 text-on-surface mb-4">Konsultasi Online</h3>
+<p class="font-body-md text-on-surface-variant mb-8">Hubungi dokter spesialis kapan saja melalui video call berkualitas tinggi tanpa harus keluar rumah.</p>
+<a class="flex items-center gap-2 text-primary font-button group-hover:gap-4 transition-all active:translate-x-1" href="#daftar">
+                        Cek Detail
+                        <span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+</a>
+</div>
+<!-- Card 2 -->
+<div class="group bg-surface-container-low p-8 rounded-xl border border-transparent hover:border-primary-container transition-all duration-300 hover:translate-y-[-8px]">
+<div class="w-14 h-14 bg-white rounded-lg flex items-center justify-center text-primary mb-6 shadow-sm">
+<span class="material-symbols-outlined text-3xl" data-icon="clinical_notes">clinical_notes</span>
+</div>
+<h3 class="font-h3 text-h3 text-on-surface mb-4">Rekam Medis Digital</h3>
+<p class="font-body-md text-on-surface-variant mb-8">Seluruh riwayat kesehatan Anda tersimpan dengan aman dan dapat diakses dengan mudah oleh Anda dan dokter.</p>
+<a class="flex items-center gap-2 text-primary font-button group-hover:gap-4 transition-all active:translate-x-1" href="#daftar">
+                        Cek Detail
+                        <span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+</a>
+</div>
+<!-- Card 3 -->
+<div class="group bg-surface-container-low p-8 rounded-xl border border-transparent hover:border-primary-container transition-all duration-300 hover:translate-y-[-8px]">
+<div class="w-14 h-14 bg-white rounded-lg flex items-center justify-center text-primary mb-6 shadow-sm">
+<span class="material-symbols-outlined text-3xl" data-icon="calendar_month">calendar_month</span>
+</div>
+<h3 class="font-h3 text-h3 text-on-surface mb-4">Janji Temu Cepat</h3>
+<p class="font-body-md text-on-surface-variant mb-8">Pilih jadwal konsultasi yang sesuai dengan waktu luang Anda dalam hitungan detik tanpa antre lama.</p>
+<a class="flex items-center gap-2 text-primary font-button group-hover:gap-4 transition-all active:translate-x-1" href="#daftar">
+                        Cek Detail
+                        <span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Tujuan Kami -->
+<section class="py-section-padding bg-background" id="tentang-kami">
+<div class="max-w-[1200px] mx-auto px-8">
+<div class="grid lg:grid-cols-12 gap-8 items-center">
+<div class="lg:col-span-5">
+<h2 class="font-h2 text-h2 text-primary mb-6">Misi Kami untuk Indonesia Sehat</h2>
+<p class="font-body-lg text-on-surface-variant mb-6">
+                        Kami percaya bahwa kesehatan berkualitas adalah hak setiap orang. MedikaHealth hadir untuk meruntuhkan batasan geografis dan waktu dalam mendapatkan layanan medis.
+                    </p>
+<p class="font-body-md text-on-surface-variant mb-10">
+                        Dengan mengintegrasikan teknologi terkini dan keahlian medis, kami membangun ekosistem kesehatan yang transparan, efisien, dan berpusat pada pasien.
+                    </p>
+<a class="bg-secondary text-on-secondary font-button text-button px-8 py-4 rounded-lg hover:bg-secondary-fixed-dim hover:text-on-secondary-fixed transition-all active:scale-95 flex items-center gap-2 w-fit" href="#layanan">
+                        Pelajari Lebih Lanjut
+                        <span class="material-symbols-outlined" data-icon="info">info</span>
+</a>
+</div>
+<div class="lg:col-span-7 grid grid-cols-2 gap-4">
+<div class="space-y-4 pt-12">
+<div class="bg-white p-6 rounded-2xl clinical-shadow border border-slate-100">
+<div class="w-12 h-12 bg-surface-container rounded-full flex items-center justify-center text-primary mb-4">
+<span class="material-symbols-outlined" data-icon="verified_user">verified_user</span>
+</div>
+<h4 class="font-h3 text-[18px] mb-2">Terpercaya</h4>
+<p class="text-sm text-on-surface-variant">Data medis Anda dilindungi enkripsi tingkat perbankan.</p>
+</div>
+<div class="bg-white p-6 rounded-2xl clinical-shadow border border-slate-100">
+<div class="w-12 h-12 bg-surface-container rounded-full flex items-center justify-center text-primary mb-4">
+<span class="material-symbols-outlined" data-icon="groups">groups</span>
+</div>
+<h4 class="font-h3 text-[18px] mb-2">Ahli</h4>
+<p class="text-sm text-on-surface-variant">Bekerja sama dengan 500+ dokter spesialis tersertifikasi.</p>
+</div>
+</div>
+<div class="space-y-4">
+<div class="bg-primary text-on-primary p-6 rounded-2xl shadow-xl h-[240px] flex flex-col justify-end">
+<span class="material-symbols-outlined text-4xl mb-4" data-icon="speed">speed</span>
+<h4 class="font-h3 text-xl mb-2">Respon Cepat</h4>
+<p class="text-sm opacity-90">Rata-rata waktu tunggu konsultasi kurang dari 5 menit.</p>
+</div>
+<div class="bg-white p-6 rounded-2xl clinical-shadow border border-slate-100">
+<div class="w-12 h-12 bg-surface-container rounded-full flex items-center justify-center text-primary mb-4">
+<span class="material-symbols-outlined" data-icon="hub">hub</span>
+</div>
+<h4 class="font-h3 text-[18px] mb-2">Terintegrasi</h4>
+<p class="text-sm text-on-surface-variant">Terhubung dengan jaringan apotek dan laboratorium nasional.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-section-padding" id="kontak">
+<div class="max-w-[1200px] mx-auto px-8">
+<div class="relative bg-primary-container rounded-3xl overflow-hidden p-12 md:p-20 text-center">
+<div class="absolute inset-0 bg-gradient-to-r from-primary to-primary-container opacity-90"></div>
+<div class="absolute top-0 right-0 w-64 h-64 bg-secondary-container opacity-20 blur-3xl -mr-32 -mt-32"></div>
+<div class="absolute bottom-0 left-0 w-64 h-64 bg-white opacity-10 blur-3xl -ml-32 -mb-32"></div>
+<div class="relative z-10">
+<h2 class="font-h1 text-h2 md:text-h1 text-white mb-6">Siap Memulai Perjalanan Kesehatan Anda?</h2>
+<p class="text-on-primary-container text-body-lg mb-10 max-w-2xl mx-auto opacity-90">
+                        Dapatkan akses penuh ke fitur MedikaHealth secara gratis sekarang juga. Pendaftaran hanya memakan waktu 2 menit.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<button class="bg-white text-primary font-button text-button px-10 py-5 rounded-full hover:bg-surface-bright transition-all hover:scale-105 shadow-lg active:scale-95">
+                            Daftar Akun Gratis
+                        </button>
+<a class="border border-white/30 text-white font-button text-button px-10 py-5 rounded-full hover:bg-white/10 transition-all active:scale-95 text-center flex items-center justify-center" href="#footer">
+                            Hubungi Tim Kami
+                        </a>
+</div>
+<div class="mt-8 flex items-center justify-center gap-4 text-white/70 text-sm">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]" data-icon="check_circle">check_circle</span>
+                            Tanpa biaya pendaftaran
+                        </div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]" data-icon="check_circle">check_circle</span>
+                            Aman &amp; Privat
+                        </div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-50 dark:bg-slate-950 w-full border-t border-slate-200 dark:border-slate-800" id="footer">
+<div class="w-full py-16 px-8 max-w-[1200px] mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
+<div class="col-span-1 md:col-span-1">
+<div class="text-xl font-bold text-blue-700 dark:text-blue-400 mb-6 font-h1">MedikaHealth</div>
+<p class="font-manrope text-sm text-slate-500 dark:text-slate-400 leading-relaxed">
+                © 2024 MedikaHealth. Solusi kesehatan modern dengan sentuhan personal. Kami mendigitalisasi layanan medis untuk akses yang lebih baik bagi semua.
+            </p>
+<div class="flex gap-4 mt-6">
+<a class="w-8 h-8 bg-surface-container rounded-full flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all active:scale-90" href="#"><span class="material-symbols-outlined text-[18px]" data-icon="public">public</span></a>
+<a class="w-8 h-8 bg-surface-container rounded-full flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all active:scale-90" href="#"><span class="material-symbols-outlined text-[18px]" data-icon="alternate_email">alternate_email</span></a>
+<a class="w-8 h-8 bg-surface-container rounded-full flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all active:scale-90" href="#"><span class="material-symbols-outlined text-[18px]" data-icon="chat">chat</span></a>
+</div>
+</div>
+<div>
+<h5 class="text-on-surface font-bold mb-6 font-manrope">Perusahaan</h5>
+<ul class="space-y-4">
+<li><a class="text-slate-500 hover:text-blue-600 transition-all font-manrope text-sm hover:translate-x-1 inline-block" href="#tentang-kami">Tentang Kami</a></li>
+<li><a class="text-slate-500 hover:text-blue-600 transition-all font-manrope text-sm hover:translate-x-1 inline-block" href="#">Karir</a></li>
+<li><a class="text-slate-500 hover:text-blue-600 transition-all font-manrope text-sm hover:translate-x-1 inline-block" href="#">Blog Kesehatan</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-on-surface font-bold mb-6 font-manrope">Bantuan</h5>
+<ul class="space-y-4">
+<li><a class="text-slate-500 hover:text-blue-600 transition-all font-manrope text-sm hover:translate-x-1 inline-block" href="#">Pusat Bantuan</a></li>
+<li><a class="text-slate-500 hover:text-blue-600 transition-all font-manrope text-sm hover:translate-x-1 inline-block" href="#">Kebijakan Privasi</a></li>
+<li><a class="text-slate-500 hover:text-blue-600 transition-all font-manrope text-sm hover:translate-x-1 inline-block" href="#">Syarat &amp; Ketentuan</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-on-surface font-bold mb-6 font-manrope">Kontak</h5>
+<ul class="space-y-4">
+<li class="flex gap-2 text-sm text-slate-500 font-manrope">
+<span class="material-symbols-outlined text-primary text-[18px]" data-icon="location_on">location_on</span>
+                    Jl. Sudirman No. 123, Jakarta Selatan
+                </li>
+<li class="flex gap-2 text-sm text-slate-500 font-manrope">
+<span class="material-symbols-outlined text-primary text-[18px]" data-icon="call">call</span>
+                    +62 21 5555 8888
+                </li>
+<li class="flex gap-2 text-sm text-slate-500 font-manrope">
+<span class="material-symbols-outlined text-primary text-[18px]" data-icon="mail">mail</span>
+                    halo@medikahealth.id
+                </li>
+</ul>
+</div>
+</div>
+</footer>
+</body></html>
